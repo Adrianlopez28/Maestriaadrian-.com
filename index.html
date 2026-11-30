@@ -1,0 +1,1526 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Actividades Digitales | Adrián Andrés López Pérez</title>
+    <meta name="author" content="Adrián Andrés López Pérez">
+    <meta name="copyright" content="© 2026 Adrián Andrés López Pérez">
+    <meta name="license" content="Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)">
+    <meta name="description" content="Portafolio de Actividades Digitales de la Maestría en Recursos Digitales Aplicados a la Educación - Universidad de Cartagena.">
+
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-primary: #f8fafc;
+            --bg-secondary: #ffffff;
+            --card-bg: #ffffff;
+            --accent-main: #10a5e9;
+            --accent-hover: #0284c7;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --shadow-color: rgba(15, 23, 42, 0.06);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--bg-secondary);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 12px var(--shadow-color);
+        }
+
+        .header-container {
+            max-width: 1250px;
+            margin: 0 auto;
+            padding: 0.9rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+        }
+
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-decoration: none;
+            color: inherit;
+            transition: opacity 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .header-brand:hover {
+            opacity: 0.85;
+        }
+
+        .uni-logo {
+            height: 52px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .header-brand h3 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-main);
+            line-height: 1.3;
+            max-width: 270px;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.6rem;
+            color: var(--text-main);
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 1.8rem;
+            align-items: center;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 0.2rem;
+            transition: color 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            position: relative;
+            font-size: 0.94rem;
+            white-space: nowrap;
+        }
+
+        .nav-link:hover, .nav-item:hover > .nav-link {
+            color: var(--accent-main);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--accent-main);
+            transition: width 0.3s;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background-color: var(--bg-secondary);
+            min-width: 280px;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+            list-style: none;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.25s ease;
+            padding: 0.6rem 0;
+        }
+
+        .nav-item:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .dropdown-item a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 0.75rem 1.4rem;
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: all 0.2s ease;
+            border-left: 3px solid transparent;
+        }
+
+        .dropdown-item a:hover {
+            color: var(--accent-main);
+            background-color: rgba(16, 165, 233, 0.06);
+            border-left-color: var(--accent-main);
+        }
+
+        .dropdown-item a i {
+            color: var(--accent-main);
+            font-size: 1rem;
+            width: 20px;
+            text-align: center;
+        }
+
+        /* Hero Banner */
+        .hero-banner {
+            max-width: 1250px;
+            width: 100%;
+            margin: 2rem auto 1.5rem;
+            padding: 0 2rem;
+        }
+
+        .hero-card {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2.5rem 2rem 2rem;
+            box-shadow: 0 10px 30px var(--shadow-color);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 240px 1fr 260px;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .author-column {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            border-right: 1px solid var(--border-color);
+            padding-right: 1.5rem;
+        }
+
+        .photo-frame {
+            padding: 5px;
+            background: #ffffff;
+            border: 3px solid var(--accent-main);
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(16, 165, 233, 0.18);
+            margin-bottom: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.03);
+        }
+
+        .author-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 9px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .author-name {
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: 0.3px;
+            margin-bottom: 0.3rem;
+            text-transform: uppercase;
+            line-height: 1.3;
+        }
+
+        .author-title {
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: var(--accent-main);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            line-height: 1.4;
+        }
+
+        .title-column {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            padding: 0 0.5rem;
+        }
+
+        .project-badge {
+            align-self: center;
+            background-color: rgba(16, 165, 233, 0.1);
+            color: var(--accent-main);
+            padding: 0.38rem 0.95rem;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .project-title {
+            font-size: 1.32rem;
+            color: var(--text-main);
+            line-height: 1.55;
+            font-weight: 600;
+            letter-spacing: -0.2px;
+        }
+
+        .mentors-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            border-left: 1px solid var(--border-color);
+            padding-left: 1.5rem;
+        }
+
+        .mentor-card {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1rem 1.2rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .mentor-card:hover {
+            border-color: rgba(16, 165, 233, 0.45);
+        }
+
+        .mentor-role {
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--accent-main);
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 0.3rem;
+        }
+
+        .mentor-name {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-main);
+            line-height: 1.3;
+        }
+
+        /* Mosaico de 5 fotos */
+        .hero-gallery {
+            margin-top: 2rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid var(--border-color);
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1.2rem;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 12px;
+            height: 125px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 10px var(--shadow-color);
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+                        box-shadow 0.35s ease,
+                        border-color 0.35s ease;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.45s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.08) translateY(-4px);
+            box-shadow: 0 12px 25px rgba(16, 165, 233, 0.25);
+            border-color: var(--accent-main);
+            z-index: 10;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Contenedores multimedia unificados */
+        .embed-frame {
+            width: 100%;
+            margin: 1.2rem 0 1.2rem;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 12px var(--shadow-color);
+            background-color: #ffffff;
+        }
+
+        .embed-16-9 {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+        }
+
+        .embed-16-9 iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            margin: 0.8rem 0 0;
+            border: 1px solid var(--border-color);
+            background-color: #000000;
+            box-shadow: 0 4px 12px var(--shadow-color);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: -50px;
+            left: 0;
+            width: 100%;
+            height: calc(100% + 50px);
+            border: 0;
+        }
+
+        /* Placeholder profesional para el Video Tutorial */
+        .video-placeholder {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin: 1.2rem 0;
+            border-radius: 10px;
+            border: 2px dashed #cbd5e1;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--text-muted);
+            gap: 0.6rem;
+        }
+
+        .video-placeholder i {
+            font-size: 2.5rem;
+            color: var(--accent-main);
+            opacity: 0.8;
+        }
+
+        .video-placeholder span {
+            font-weight: 600;
+            color: var(--text-main);
+            font-size: 0.95rem;
+        }
+
+        .video-placeholder small {
+            font-size: 0.82rem;
+            max-width: 320px;
+            line-height: 1.4;
+        }
+
+        .avatar-subitem {
+            border-top: 1px dashed var(--border-color);
+            padding-top: 1.2rem;
+            margin-top: 1.2rem;
+        }
+
+        .avatar-subitem:first-of-type {
+            border-top: none;
+            padding-top: 0.5rem;
+            margin-top: 0;
+        }
+
+        .avatar-subitem-title {
+            font-size: 0.94rem;
+            font-weight: 700;
+            color: var(--accent-main);
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .avatar-subitem-desc {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-top: 0.4rem;
+            margin-bottom: 0.6rem;
+            line-height: 1.5;
+        }
+
+        /* Main Content Grid */
+        main {
+            max-width: 1250px;
+            width: 100%;
+            margin: 1rem auto 2.5rem;
+            padding: 0 2rem;
+            flex: 1;
+        }
+
+        .section-category {
+            margin-bottom: 4.5rem;
+            scroll-margin-top: 105px;
+        }
+
+        .category-title {
+            font-size: 1.75rem;
+            color: var(--text-main);
+            padding-bottom: 0.8rem;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            position: relative;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .category-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            bottom: -1px;
+            left: 0;
+            background-color: var(--accent-main);
+            border-radius: 2px;
+        }
+
+        .category-title i {
+            color: var(--accent-main);
+            font-size: 1.55rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 16px var(--shadow-color);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
+            border-color: rgba(16, 165, 233, 0.35);
+        }
+
+        .card-icon {
+            font-size: 2.2rem;
+            color: var(--accent-main);
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.35rem;
+            margin-bottom: 0.7rem;
+            color: var(--text-main);
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+            margin-bottom: 1rem;
+            line-height: 1.65;
+        }
+
+        .btn-card {
+            align-self: flex-start;
+            padding: 0.7rem 1.35rem;
+            background-color: transparent;
+            color: var(--accent-main);
+            border: 2px solid var(--accent-main);
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 0.4rem;
+            cursor: pointer;
+        }
+
+        .btn-card:hover {
+            background-color: var(--accent-main);
+            color: #ffffff;
+            box-shadow: 0 5px 15px rgba(16, 165, 233, 0.3);
+        }
+
+        .btn-pending {
+            border-color: #cbd5e1;
+            color: var(--text-muted);
+            cursor: default;
+        }
+
+        .btn-pending:hover {
+            background-color: #f1f5f9;
+            color: var(--text-muted);
+            box-shadow: none;
+        }
+
+        /* Estilos de Licencia Creative Commons */
+        .cc-inline-link {
+            color: var(--accent-main);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .cc-inline-link:hover {
+            text-decoration: underline;
+        }
+
+        .cc-icon {
+            max-width: 1.05em;
+            max-height: 1.05em;
+            margin-left: 0.2em;
+            vertical-align: middle;
+        }
+
+        /* Modales Profesionales (Referencias, Agradecimientos, Mapa de Navegación) */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            z-index: 2000;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal-box {
+            background-color: #ffffff;
+            border-radius: 16px;
+            width: 100%;
+            max-width: 820px;
+            max-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22);
+            overflow: hidden;
+            animation: modalFadeIn 0.25s ease;
+        }
+
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: translateY(12px) scale(0.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .modal-header {
+            padding: 1.4rem 1.8rem;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #f8fafc;
+        }
+
+        .modal-header h3 {
+            font-size: 1.25rem;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .modal-header h3 i {
+            color: var(--accent-main);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 1.4rem;
+            color: var(--text-muted);
+            cursor: pointer;
+            padding: 0.3rem 0.5rem;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .modal-close:hover {
+            background-color: #e2e8f0;
+            color: var(--text-main);
+        }
+
+        .modal-body {
+            padding: 1.8rem;
+            overflow-y: auto;
+            line-height: 1.7;
+            color: var(--text-main);
+        }
+
+        /* Estilo APA 7.ª edición con sangría francesa */
+        .apa-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.1rem;
+        }
+
+        .apa-list li {
+            padding-left: 2.2rem;
+            text-indent: -2.2rem;
+            font-size: 0.93rem;
+            color: var(--text-main);
+            text-align: left;
+        }
+
+        /* Estilo de Agradecimientos */
+        .thanks-text p {
+            margin-bottom: 1.1rem;
+            font-size: 0.95rem;
+            color: var(--text-main);
+            text-align: justify;
+        }
+
+        .thanks-signature {
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px dashed var(--border-color);
+            text-align: right;
+            font-weight: 600;
+            color: var(--accent-main);
+        }
+
+        /* Estilo del Mapa de Navegación Interactivo */
+        .sitemap-root {
+            text-align: center;
+            background-color: var(--accent-main);
+            color: #ffffff;
+            padding: 0.85rem 1.4rem;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.98rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 12px rgba(16, 165, 233, 0.25);
+        }
+
+        .sitemap-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.2rem;
+        }
+
+        .sitemap-branch {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--accent-main);
+            border-radius: 10px;
+            padding: 1.1rem 1.2rem;
+        }
+
+        .sitemap-branch h4 {
+            font-size: 0.96rem;
+            color: var(--text-main);
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sitemap-branch h4 i {
+            color: var(--accent-main);
+        }
+
+        .sitemap-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .sitemap-links a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.45rem 0.7rem;
+            border-radius: 6px;
+            background-color: #ffffff;
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.86rem;
+            transition: all 0.2s ease;
+        }
+
+        .sitemap-links a:hover {
+            border-color: var(--accent-main);
+            color: var(--accent-main);
+            transform: translateX(4px);
+        }
+
+        .sitemap-links a i {
+            color: var(--accent-main);
+            font-size: 0.85rem;
+            width: 18px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-secondary);
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            padding: 2.5rem 2rem;
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-top: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .footer-cc {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            max-width: 720px;
+        }
+
+        .footer-cc-badge {
+            height: 36px;
+            width: auto;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer-cc-badge:hover {
+            opacity: 0.85;
+        }
+
+        .footer-cc p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* Responsive Mobile Layout */
+        @media (max-width: 992px) {
+            .header-container {
+                flex-wrap: wrap;
+                justify-content: space-between;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            header nav {
+                width: 100%;
+            }
+
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                align-items: flex-start;
+                width: 100%;
+                gap: 0.4rem;
+                padding-top: 1rem;
+                border-top: 1px solid var(--border-color);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .nav-item {
+                width: 100%;
+            }
+
+            .dropdown-menu {
+                position: static;
+                display: none;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                box-shadow: none;
+                border: none;
+                padding: 0.3rem 0 0.5rem 1rem;
+                background-color: transparent;
+                min-width: auto;
+            }
+
+            .nav-item.open .dropdown-menu {
+                display: block;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .author-column {
+                border-right: none;
+                border-bottom: 1px solid var(--border-color);
+                padding-right: 0;
+                padding-bottom: 1.5rem;
+            }
+
+            .mentors-column {
+                border-left: none;
+                border-top: 1px solid var(--border-color);
+                padding-left: 0;
+                padding-top: 1.5rem;
+            }
+
+            .project-title {
+                font-size: 1.18rem;
+            }
+
+            .hero-gallery {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .gallery-item:nth-child(4), .gallery-item:nth-child(5) {
+                display: none;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .sitemap-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .header-container, .hero-banner, main {
+                padding-left: 1.2rem;
+                padding-right: 1.2rem;
+            }
+
+            .hero-card {
+                padding: 1.8rem 1.2rem;
+            }
+
+            .hero-gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery-item:nth-child(3) {
+                display: none;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="header-container">
+            <a href="https://www.unicartagena.edu.co" target="_blank" rel="noopener noreferrer" class="header-brand">
+                <img src="https://lh3.googleusercontent.com/d/1Hu78pXAgsSloGWK1I5FWcFkX-jq5AnXF" alt="Logo Universidad de Cartagena" class="uni-logo">
+                <h3>Asignatura: Diseño y Construcción de Recursos Educativos Digitales</h3>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <!-- Menú 1. Identificando -->
+                    <li class="nav-item">
+                        <a href="#identificando" class="nav-link">
+                            1. Identificando <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem;"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-item"><a href="#avatar"><i class="fa-solid fa-user-gear"></i> Avatar</a></li>
+                            <li class="dropdown-item"><a href="#poster-digital"><i class="fa-solid fa-image"></i> Póster digital</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Menú 2. Referenciando -->
+                    <li class="nav-item">
+                        <a href="#referenciando" class="nav-link">
+                            2. Referenciando <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem;"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-item"><a href="#ebook"><i class="fa-solid fa-book-open"></i> E-book</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Menú 3. Diseñando -->
+                    <li class="nav-item">
+                        <a href="#disenando" class="nav-link">
+                            3. Diseñando <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem;"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-item"><a href="#unidad-didactica"><i class="fa-solid fa-layer-group"></i> Unidad didáctica</a></li>
+                            <li class="dropdown-item"><a href="#infografia"><i class="fa-solid fa-chart-pie"></i> Infografía: Propuesta</a></li>
+                            <li class="dropdown-item"><a href="#producto-final"><i class="fa-solid fa-box-archive"></i> Producto final</a></li>
+                            <li class="dropdown-item"><a href="#video-tutorial"><i class="fa-solid fa-video"></i> Video tutorial</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Menú 4. Créditos -->
+                    <li class="nav-item">
+                        <a href="#creditos" class="nav-link">
+                            4. Créditos <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem;"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-item"><a href="#referencias"><i class="fa-solid fa-book-bookmark"></i> Referencias Bibliográficas (APA v7)</a></li>
+                            <li class="dropdown-item"><a href="#agradecimientos"><i class="fa-solid fa-heart"></i> Agradecimientos</a></li>
+                            <li class="dropdown-item"><a href="#licenciamiento"><i class="fa-brands fa-creative-commons"></i> Licenciamiento (Creative Commons)</a></li>
+                            <li class="dropdown-item"><a href="#mapa-navegacion"><i class="fa-solid fa-sitemap"></i> Mapa de navegación</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-banner">
+        <div class="hero-card">
+            <div class="hero-grid">
+                
+                <!-- Columna 1: Autor -->
+                <div class="author-column">
+                    <div class="photo-frame">
+                        <img src="https://lh3.googleusercontent.com/d/1pRqs4Q3_6vyiJSIAeAk5NPS4TZixH3Jb" alt="Adrián Andrés López Pérez" class="author-photo">
+                    </div>
+                    <h2 class="author-name">ADRIÁN ANDRÉS LÓPEZ PÉREZ</h2>
+                    <p class="author-title">NORMALISTA SUPERIOR - INGENIERO DE SOFTWARE</p>
+                </div>
+
+                <!-- Columna 2: Título del Proyecto -->
+                <div class="title-column">
+                    <div class="project-badge">
+                        <i class="fa-solid fa-graduation-cap"></i> Proyecto de Investigación
+                    </div>
+                    <h1 class="project-title">
+                        Fortalecimiento de la Competencia Lectora a través del Aprendizaje Basado en Secuencias Didácticas y Herramientas Tecnológicas de Gamificación en estudiantes del grado Sexto de la I. E. Técnica Remedios Solano del municipio de Barrancas – La Guajira.
+                    </h1>
+                </div>
+
+                <!-- Columna 3: Directora y Tutor -->
+                <div class="mentors-column">
+                    <div class="mentor-card">
+                        <span class="mentor-role"><i class="fa-solid fa-user-tie"></i> Directora Trabajo de Grado</span>
+                        <h4 class="mentor-name">Milagro de Jesús Pérez Pérez</h4>
+                    </div>
+
+                    <div class="mentor-card">
+                        <span class="mentor-role"><i class="fa-solid fa-chalkboard-user"></i> Tutor de Asignatura</span>
+                        <h4 class="mentor-name">Edwin Fernando Farfán Bareño</h4>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Mosaico de 5 fotos -->
+            <div class="hero-gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=400&auto=format&fit=crop" alt="Contexto educativo">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=400&auto=format&fit=crop" alt="Tecnología educativa">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=400&auto=format&fit=crop" alt="Trabajo colaborativo">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=400&auto=format&fit=crop" alt="Gamificación educativa">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=400&auto=format&fit=crop" alt="Ambiente escolar">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- SECCIÓN 1: IDENTIFICANDO -->
+        <section id="identificando" class="section-category">
+            <h2 class="category-title"><i class="fa-solid fa-id-card"></i> 1. Identificando</h2>
+            <div class="cards-grid">
+                
+                <!-- TARJETA AVATAR -->
+                <div class="card" id="avatar">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+                        <h3>Avatar</h3>
+                        <p>Representación digital e interactiva del perfil docente y del proyecto de investigación.</p>
+                        
+                        <div class="avatar-subitem">
+                            <h4 class="avatar-subitem-title"><i class="fa-solid fa-circle-play"></i> Avatar 1 - Presentación del Proyecto</h4>
+                            <p class="avatar-subitem-desc">
+                                Presenta el título del trabajo de grado con sus respectivos autores, incluyendo a la Directora del proyecto de investigación.
+                            </p>
+                            <div class="video-container">
+                                <iframe title="Avatar 1 - Presentación del Proyecto" src="https://drive.google.com/file/d/1w2W1mAlXbLDiq2aNpmSVXHhbvlAPzIgG/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
+                            </div>
+                        </div>
+
+                        <div class="avatar-subitem">
+                            <h4 class="avatar-subitem-title"><i class="fa-solid fa-circle-play"></i> Avatar 2 - Planteamiento del Problema</h4>
+                            <p class="avatar-subitem-desc">
+                                Expone la problemática identificada en la institución educativa y su respectivo planteamiento del problema.
+                            </p>
+                            <div class="video-container">
+                                <iframe title="Avatar 2 - Planteamiento del Problema" src="https://drive.google.com/file/d/1bBDQjCVixjJl6B2REfdrB9LlJiDLq7lo/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TARJETA PÓSTER DIGITAL -->
+                <div class="card" id="poster-digital">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-file-image"></i></div>
+                        <h3>Póster digital</h3>
+                        <p>Síntesis visual interactiva para la presentación temática del proyecto.</p>
+                        
+                        <div style="position: relative; width: 100%; height: 0; padding-top: 177.7778%; box-shadow: 0 4px 12px var(--shadow-color); margin: 1.2rem 0; overflow: hidden; border-radius: 10px; border: 1px solid var(--border-color); will-change: transform;">
+                            <iframe title="Póster Académico Digital" loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none;"
+                                src="https://www.canva.com/design/DAHWcaw7Zzc/fx41EYAphQH99tv8hswI9w/view?embed" allowfullscreen allow="fullscreen">
+                            </iframe>
+                        </div>
+                    </div>
+                    <a href="https://www.canva.com/design/DAHWcaw7Zzc/fx41EYAphQH99tv8hswI9w/view?utm_content=DAHWcaw7Zzc&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener noreferrer" class="btn-card">
+                        Abrir Póster Académico <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: REFERENCIANDO -->
+        <section id="referenciando" class="section-category">
+            <h2 class="category-title"><i class="fa-solid fa-book-bookmark"></i> 2. Referenciando</h2>
+            <div class="cards-grid">
+                <div class="card" id="ebook">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-book-journal-whills"></i></div>
+                        <h3>E-book</h3>
+                        <p>Libro electrónico con marco teórico, referencias académicas y contenido multimedia.</p>
+                        
+                        <div class="embed-frame" style="position: relative; height: 0; padding-bottom: 65%;">
+                            <iframe title="E-book - Marco Teórico" src="https://read.bookcreator.com/mUlV83cGG7SwT6htVU0ZlUNUfMb2/6Blz8vfYTlea-mVPxsqolA" 
+                                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+                                allowfullscreen allow="fullscreen" loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                    <a href="https://read.bookcreator.com/mUlV83cGG7SwT6htVU0ZlUNUfMb2/6Blz8vfYTlea-mVPxsqolA" target="_blank" rel="noopener noreferrer" class="btn-card">
+                        Abrir E-book en Pantalla Completa <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: DISEÑANDO -->
+        <section id="disenando" class="section-category">
+            <h2 class="category-title"><i class="fa-solid fa-compass-drafting"></i> 3. Diseñando</h2>
+            <div class="cards-grid">
+                <div class="card" id="unidad-didactica">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>Unidad didáctica</h3>
+                        <p>Planificación de la secuencia didáctica, objetivos y actividades integradas.</p>
+                        
+                        <div class="embed-frame">
+                            <div class="embed-16-9">
+                                <iframe title="Unidad Didáctica" src="https://view.genially.com/6ad9842c557c7e90c0521692" allowfullscreen loading="lazy"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://view.genially.com/6ad9842c557c7e90c0521692" target="_blank" rel="noopener noreferrer" class="btn-card">
+                        Ver Unidad <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="card" id="infografia">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3>Infografía: Propuesta metodológica</h3>
+                        <p>Esquema metodológico simplificado e ilustrado para el proceso de aprendizaje.</p>
+                        
+                        <div class="embed-frame">
+                            <div class="embed-16-9">
+                                <iframe title="Infografía: Propuesta metodológica" src="https://view.genially.com/6af24e801c0cea4ba4cf45da" allowfullscreen loading="lazy"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://view.genially.com/6af24e801c0cea4ba4cf45da" target="_blank" rel="noopener noreferrer" class="btn-card">
+                        Ver Infografía <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="card" id="producto-final">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-box-archive"></i></div>
+                        <h3>Producto final</h3>
+                        <p>Recurso Educativo Digital interactivo: <strong>“Leer, inferir y argumentar: ruta gamificada para fortalecer la comprensión lectora”</strong> (Modelo ADDIE, Diagnóstico, 3 Módulos, Post-test y enlace a Google Classroom).</p>
+                        
+                        <div class="embed-frame">
+                            <iframe 
+                                title="Producto Final - Recurso Educativo Digital"
+                                src="https://adrianlopez28.github.io/diagnostico/"
+                                style="width: 100%; height: 520px; border: 0; display: block;"
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                    <a href="https://adrianlopez28.github.io/diagnostico/" target="_blank" rel="noopener noreferrer" class="btn-card">
+                        Ver Producto en Pantalla Completa <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="card" id="video-tutorial">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-video"></i></div>
+                        <h3>Video tutorial</h3>
+                        <p>Explicación navegable paso a paso sobre el uso y alcance del Recurso Educativo Digital.</p>
+
+                        <!-- CUANDO TENGAS EL VIDEO: Reemplaza este bloque placeholder por el div video-container o embed-frame comentado abajo -->
+                        <div class="video-placeholder">
+                            <i class="fa-solid fa-clapperboard"></i>
+                            <span>Video tutorial en preparación</span>
+                            <small>Aquí se integrará el recorrido guiado sobre el manejo del portafolio y del Recurso Educativo Digital.</small>
+                        </div>
+
+                        <!--
+                        <div class="embed-frame">
+                            <div class="embed-16-9">
+                                <iframe title="Video Tutorial del RED" src="PEGAR_AQUI_URL_EMBED_YOUTUBE_O_DRIVE" allowfullscreen loading="lazy"></iframe>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+                    <span class="btn-card btn-pending">
+                        Próximamente disponible <i class="fa-solid fa-clock"></i>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: CRÉDITOS -->
+        <section id="creditos" class="section-category">
+            <h2 class="category-title"><i class="fa-solid fa-award"></i> 4. Créditos</h2>
+            <div class="cards-grid">
+                
+                <!-- TARJETA REFERENCIAS BIBLIOGRÁFICAS -->
+                <div class="card" id="referencias">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-quote-right"></i></div>
+                        <h3>Referencias Bibliográficas</h3>
+                        <p>Fuentes documentales y referentes teóricos que sustentan la propuesta pedagógica y tecnológica, estructurados bajo las normas <strong>APA 7.ª edición</strong>.</p>
+                    </div>
+                    <button type="button" class="btn-card" data-modal="modal-referencias">
+                        Ver Referencias (APA v7) <i class="fa-solid fa-book-open"></i>
+                    </button>
+                </div>
+
+                <!-- TARJETA AGRADECIMIENTOS -->
+                <div class="card" id="agradecimientos">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-heart"></i></div>
+                        <h3>Agradecimientos</h3>
+                        <p>Reconocimiento a la Universidad de Cartagena, a la directora de trabajo de grado, al tutor de asignatura y a la comunidad educativa de la I. E. Técnica Remedios Solano.</p>
+                    </div>
+                    <button type="button" class="btn-card" data-modal="modal-agradecimientos">
+                        Leer Agradecimientos <i class="fa-solid fa-envelope-open-text"></i>
+                    </button>
+                </div>
+
+                <!-- TARJETA LICENCIAMIENTO -->
+                <div class="card" id="licenciamiento">
+                    <div>
+                        <div class="card-icon"><i class="fa-brands fa-creative-commons"></i></div>
+                        <h3>Licenciamiento (Creative Commons)</h3>
+                        <p>
+                            <a href="https://adrianlopez28.github.io/Maestriaadrian-.com/" target="_blank" rel="noopener noreferrer" class="cc-inline-link">Portafolio de Actividades Digitales</a> 
+                            © 2026 por 
+                            <a href="https://github.com/Adrianlopez28" target="_blank" rel="noopener noreferrer" class="cc-inline-link">ADRIÁN ANDRÉS LÓPEZ PÉREZ</a> 
+                            está bajo la licencia 
+                            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer" class="cc-inline-link">CC BY-NC-SA 4.0</a>
+                            <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC" class="cc-icon"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY" class="cc-icon"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC" class="cc-icon"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA" class="cc-icon">
+                        </p>
+                        <p style="font-size: 0.86rem;">
+                            Se permite compartir y adaptar este material con fines educativos citando al autor, sin uso comercial y manteniendo la misma licencia.
+                        </p>
+                    </div>
+                    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer" class="btn-card">
+                        Ver Licencia Oficial <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <!-- TARJETA MAPA DE NAVEGACIÓN -->
+                <div class="card" id="mapa-navegacion">
+                    <div>
+                        <div class="card-icon"><i class="fa-solid fa-sitemap"></i></div>
+                        <h3>Mapa de navegación</h3>
+                        <p>Estructura jerárquica e interactiva que organiza las secciones y recursos digitales del portafolio para facilitar el acceso rápido.</p>
+                    </div>
+                    <button type="button" class="btn-card" data-modal="modal-mapa">
+                        Explorar Mapa <i class="fa-solid fa-diagram-project"></i>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL 1: REFERENCIAS BIBLIOGRÁFICAS (APA 7.ª EDICIÓN) -->
+    <div class="modal-overlay" id="modal-referencias" role="dialog" aria-modal="true" aria-labelledby="titulo-referencias">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="titulo-referencias"><i class="fa-solid fa-book-bookmark"></i> Referencias Bibliográficas (APA 7.ª edición)</h3>
+                <button type="button" class="modal-close" aria-label="Cerrar">&times;</button>
+            </div>
+            <div class="modal-body">
+                <ul class="apa-list">
+                    <li>Branch, R. M. (2009). <em>Instructional design: The ADDIE approach</em>. Springer.</li>
+                    <li>Cassany, D. (2006). <em>Tras las líneas: Sobre la lectura contemporánea</em>. Anagrama.</li>
+                    <li>Díaz Barriga, Á. (2013). <em>Guía para la elaboración de una secuencia didáctica</em>. Universidad Nacional Autónoma de México.</li>
+                    <li>Kapp, K. M. (2012). <em>The gamification of learning and instruction: Game-based methods and strategies for training and education</em>. Pfeiffer.</li>
+                    <li>Ministerio de Educación Nacional [MEN]. (2006). <em>Estándares básicos de competencias en lenguaje, matemáticas, ciencias y ciudadanas</em>. Imprenta Nacional de Colombia.</li>
+                    <li>Ministerio de Educación Nacional [MEN]. (2016). <em>Derechos básicos de aprendizaje: Lenguaje</em> (2.ª ed.). Panamericana Formas e Impresos.</li>
+                    <li>Solé, I. (1992). <em>Estrategias de lectura</em>. Graó.</li>
+                    <li>Werbach, K., y Hunter, D. (2012). <em>For the win: How game thinking can revolutionize your business</em>. Wharton Digital Press.</li>
+                    <li>Zichermann, G., y Cunningham, C. (2011). <em>Gamification by design: Implementing game mechanics in web and mobile apps</em>. O'Reilly Media.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: AGRADECIMIENTOS -->
+    <div class="modal-overlay" id="modal-agradecimientos" role="dialog" aria-modal="true" aria-labelledby="titulo-agradecimientos">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="titulo-agradecimientos"><i class="fa-solid fa-heart"></i> Agradecimientos</h3>
+                <button type="button" class="modal-close" aria-label="Cerrar">&times;</button>
+            </div>
+            <div class="modal-body thanks-text">
+                <p>
+                    Expreso mi sincero agradecimiento a la <strong>Universidad de Cartagena</strong> y al programa de <strong>Maestría en Recursos Digitales Aplicados a la Educación</strong>, por brindar los espacios académicos y formativos que hicieron posible el diseño y construcción de este portafolio y del Recurso Educativo Digital.
+                </p>
+                <p>
+                    A mi directora de trabajo de grado, <strong>Milagro de Jesús Pérez Pérez</strong>, y al tutor de la asignatura, <strong>Edwin Fernando Farfán Bareño</strong>, por su orientación pedagógica, rigor académico y acompañamiento constante durante cada fase del proyecto.
+                </p>
+                <p>
+                    De manera especial, agradezco a las directivas, docentes y estudiantes del grado sexto de la <strong>Institución Educativa Técnica Remedios Solano</strong> del municipio de Barrancas, La Guajira, por su disposición, entusiasmo y participación activa en la implementación de la ruta gamificada para el fortalecimiento de la competencia lectora.
+                </p>
+                <p>
+                    Finalmente, a mi familia, por su apoyo incondicional, paciencia y motivación permanente en este proceso de crecimiento profesional y personal.
+                </p>
+                <div class="thanks-signature">
+                    — Adrián Andrés López Pérez, 2026
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: MAPA DE NAVEGACIÓN INTERACTIVO -->
+    <div class="modal-overlay" id="modal-mapa" role="dialog" aria-modal="true" aria-labelledby="titulo-mapa">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="titulo-mapa"><i class="fa-solid fa-sitemap"></i> Mapa de navegación del portafolio</h3>
+                <button type="button" class="modal-close" aria-label="Cerrar">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="sitemap-root">
+                    <i class="fa-solid fa-house-laptop"></i> Portafolio de Actividades Digitales — Inicio
+                </div>
+                <div class="sitemap-grid">
+                    <div class="sitemap-branch">
+                        <h4><i class="fa-solid fa-id-card"></i> 1. Identificando</h4>
+                        <ul class="sitemap-links">
+                            <li><a href="#avatar" class="sitemap-jump"><i class="fa-solid fa-user-gear"></i> Avatar (Presentación y Problema)</a></li>
+                            <li><a href="#poster-digital" class="sitemap-jump"><i class="fa-solid fa-image"></i> Póster digital</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sitemap-branch">
+                        <h4><i class="fa-solid fa-book-bookmark"></i> 2. Referenciando</h4>
+                        <ul class="sitemap-links">
+                            <li><a href="#ebook" class="sitemap-jump"><i class="fa-solid fa-book-open"></i> E-book (Marco Teórico)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sitemap-branch">
+                        <h4><i class="fa-solid fa-compass-drafting"></i> 3. Diseñando</h4>
+                        <ul class="sitemap-links">
+                            <li><a href="#unidad-didactica" class="sitemap-jump"><i class="fa-solid fa-layer-group"></i> Unidad didáctica</a></li>
+                            <li><a href="#infografia" class="sitemap-jump"><i class="fa-solid fa-chart-pie"></i> Infografía: Propuesta metodológica</a></li>
+                            <li><a href="#producto-final" class="sitemap-jump"><i class="fa-solid fa-box-archive"></i> Producto final (RED Gamificado)</a></li>
+                            <li><a href="#video-tutorial" class="sitemap-jump"><i class="fa-solid fa-video"></i> Video tutorial</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sitemap-branch">
+                        <h4><i class="fa-solid fa-award"></i> 4. Créditos</h4>
+                        <ul class="sitemap-links">
+                            <li><a href="#referencias" class="sitemap-jump"><i class="fa-solid fa-quote-right"></i> Referencias Bibliográficas (APA v7)</a></li>
+                            <li><a href="#agradecimientos" class="sitemap-jump"><i class="fa-solid fa-heart"></i> Agradecimientos</a></li>
+                            <li><a href="#licenciamiento" class="sitemap-jump"><i class="fa-brands fa-creative-commons"></i> Licenciamiento CC BY-NC-SA 4.0</a></li>
+                            <li><a href="#mapa-navegacion" class="sitemap-jump"><i class="fa-solid fa-sitemap"></i> Mapa de navegación</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-cc">
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer">
+                <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc-sa.svg" alt="Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional" class="footer-cc-badge">
+            </a>
+            <p>
+                <a href="https://adrianlopez28.github.io/Maestriaadrian-.com/" target="_blank" rel="noopener noreferrer" class="cc-inline-link">Portafolio de Actividades Digitales</a> 
+                © 2026 por 
+                <a href="https://github.com/Adrianlopez28" target="_blank" rel="noopener noreferrer" class="cc-inline-link">ADRIÁN ANDRÉS LÓPEZ PÉREZ</a> 
+                está bajo la licencia 
+                <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer" class="cc-inline-link">Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)</a>
+                <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC" class="cc-icon"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY" class="cc-icon"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC" class="cc-icon"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA" class="cc-icon">
+            </p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS: MENÚ RESPONSIVE Y MODALES -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const toggleBtn = document.getElementById('menu-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            const navItems = document.querySelectorAll('.nav-item');
+
+            // Menú móvil
+            toggleBtn.addEventListener('click', function() {
+                const isActive = navMenu.classList.toggle('active');
+                toggleBtn.setAttribute('aria-expanded', isActive);
+            });
+
+            navItems.forEach(item => {
+                const link = item.querySelector('.nav-link');
+                link.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 992) {
+                        e.preventDefault();
+                        item.classList.toggle('open');
+                    }
+                });
+            });
+
+            document.querySelectorAll('.dropdown-item a').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth <= 992) {
+                        navMenu.classList.remove('active');
+                        toggleBtn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            });
+
+            // Control de ventanas modales
+            const openButtons = document.querySelectorAll('[data-modal]');
+            const closeButtons = document.querySelectorAll('.modal-close');
+            const overlays = document.querySelectorAll('.modal-overlay');
+
+            function closeAllModals() {
+                overlays.forEach(overlay => overlay.classList.remove('active'));
+                document.body.style.overflow = '';
+            }
+
+            openButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const targetModal = document.getElementById(this.dataset.modal);
+                    if (targetModal) {
+                        targetModal.classList.add('active');
+                        document.body.style.overflow = 'hidden';
+                    }
+                });
+            });
+
+            closeButtons.forEach(btn => {
+                btn.addEventListener('click', closeAllModals);
+            });
+
+            overlays.forEach(overlay => {
+                overlay.addEventListener('click', function(e) {
+                    if (e.target === overlay) {
+                        closeAllModals();
+                    }
+                });
+            });
+
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    closeAllModals();
+                }
+            });
+
+            // Cerrar modal al navegar desde el Mapa de navegación
+            document.querySelectorAll('.sitemap-jump').forEach(link => {
+                link.addEventListener('click', closeAllModals);
+            });
+        });
+    </script>
+</body>
+</html>
